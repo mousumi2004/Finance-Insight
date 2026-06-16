@@ -233,11 +233,11 @@ App opens at:
 ---
 
 ## 👤 Author
-**Suryasnata Mohapatra**  
+**Mousumi Swain**  
 Infosys Springboard — Batch 3  
 Project: **FinanceInsight – Financial NER System**
 
-GitHub: [https://github.com/Suryasnata1404](https://github.com/Suryasnata1404)  
+GitHub: [https://github.com/ mousumi2004](https://github.com/ mousumi2004)  
 
 ---
 
