@@ -161,7 +161,7 @@ Finance-Insight/
 
 ### **1️⃣ Clone the repository**
 ```bash
-git clone https://github.com/Suryasnata1404/Finance-Insight.git
+git clone https://github.com/mousumi2004/Finance-Insight.git
 ```
 
 ### **2️⃣ Navigate**
@@ -237,7 +237,7 @@ App opens at:
 Infosys Springboard — Batch 3  
 Project: **FinanceInsight – Financial NER System**
 
-GitHub: [https://github.com/ mousumi2004](https://github.com/ mousumi2004)  
+GitHub: [https://github.com/mousumi2004](https://github.com/mousumi2004)  
 
 ---
 
